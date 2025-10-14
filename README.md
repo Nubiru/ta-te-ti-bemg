@@ -1,5 +1,7 @@
 # 🎮 Ta-Te-Ti BEMG - Algoritmos Inteligentes
 
+## Enlace Vercel: https://ta-te-ti-bemg.vercel.app/
+
 ## 📋 Descripción del Proyecto - Grupo BEMG
 
 Este proyecto implementa algoritmos inteligentes para el juego Ta-Te-Ti (Tres en Raya) en dos variantes:
